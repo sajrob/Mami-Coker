@@ -1,0 +1,7 @@
+{
+  "name": "Mami Coker",
+  "description": "A trusted marketplace connecting local freelancers and skilled tradespeople with clients in their community.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
